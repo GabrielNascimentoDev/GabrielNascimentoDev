@@ -4,7 +4,13 @@
 
 
 
-Sou estudante do 2º ano de Sistemas Para Internet (TSI) 🎓 no Senac. Sou um aprendente apaixonado que está sempre disposto a aprender e trabalhar em diferentes tecnologias e domínios. Adoro explorar novas tecnologias e aproveitá-las para resolver problemas da vida real. Além disso, também adoro guiar e mentorar iniciantes. Atualmente estou focado em Desenvolvimento Web 🌐 e trabalhando nas minhas habilidades de Programacao orientada a objetos.
+🎓 Estudante de **Sistemas para Internet (TSI) no Senac**, apaixonado por tecnologia, desenvolvimento de software e inovação.
+
+Atualmente, estou aprofundando meus conhecimentos em **Python, Inteligência Artificial, LLMs e Agentes de IA**, explorando como essas tecnologias podem ser aplicadas para resolver problemas reais e construir soluções inteligentes.
+
+Também tenho interesse em **desenvolvimento web, arquitetura de software e programação orientada a objetos**, sempre buscando expandir minhas habilidades por meio de projetos práticos e aprendizado contínuo.
+
+Acredito no poder do compartilhamento de conhecimento e gosto de contribuir com a comunidade, ajudando outros desenvolvedores em sua jornada de aprendizado. 🚀
 
 <div align="center">
   
